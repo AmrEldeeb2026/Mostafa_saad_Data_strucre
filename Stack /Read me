@@ -1,0 +1,24 @@
+Stack – Data Structure
+
+This directory contains my C++ implementations and problem-solving practice related to the Stack data structure.
+
+Topics & Practice
+
+- Stack Implementation Using Arrays
+- Stack Implementation Using Linked Lists
+- Push Operation
+- Pop Operation
+- Top / Peek Operation
+- IsEmpty Operation
+- Stack Size
+- Stack Applications
+
+Problem Solutions
+
+Solutions are organized into separate directories, with each directory representing a specific problem or implementation.
+
+Complexity Analysis
+
+I aim to understand and analyze the time and space complexity of each operation and implementation.
+
+Language: C++
